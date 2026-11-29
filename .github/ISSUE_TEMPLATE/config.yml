@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A private page or a question about your account
+    url: https://fullpagecapture.net/contact/
+    about: Write to us privately. Issues here are public.
+  - name: Help and guides
+    url: https://fullpagecapture.net/help/
+    about: How to capture, annotate and export.
