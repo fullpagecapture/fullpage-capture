@@ -4,7 +4,7 @@
 
 Full page screenshot of any website in one click. FullPage Capture scrolls the page, captures every screen and stitches one long screenshot of the entire page. No sign up, no watermark.
 
-[Website](https://fullpagecapture.net/) | [Chrome Web Store](https://chromewebstore.google.com/detail/fullpage-capture-full-pag/ggacghlcchiiejclfdajbpkbjfgjhfol) | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pgneccikmjafkbghomcjephkalaghfcj) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/fullpage-capture@fullpagecapture.net/) | Opera add-ons: coming soon
+[Website](https://fullpagecapture.net/) | [Chrome Web Store](https://chromewebstore.google.com/detail/fullpage-capture-full-pag/ggacghlcchiiejclfdajbpkbjfgjhfol) | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pgneccikmjafkbghomcjephkalaghfcj) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/fullpagecapture-net/) | Opera add-ons: coming soon
 
 ## What it does
 
